@@ -60,7 +60,7 @@ For every notification, the object that is exchanged is a [FHIR message Bundle].
 
 The message event codes identify the purpose for the notification.  For this framework a set of concepts describing the purpose of the Da Vinci unsolicited notification has been created.
 
-{% include list-simple-codesystems.xhtml %}
+{% include list-simple-codesystems-en.xhtml %}
 
 These concepts represent a 'starter set' and will be supplemented with additional concepts in the future. Note that there is no HL7 v2 messaging equivalent to these codes. However when available, a relationship between concepts in the notification event codes and concepts used in the notification "focus" resource is documented. For example concepts that correspond to the admission transfer and discharge events.
 

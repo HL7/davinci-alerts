@@ -92,11 +92,11 @@ The Following MessageDefinition and GraphDefinition can be used to formally defi
 
 **MessageDefinition**
 
-{% include list-simple-messagedefinitions.xhtml %}
+{% include list-simple-messagedefinitions-en.xhtml %}
 
 **GraphDefinition**
 
-{% include list-simple-graphdefinitions.xhtml %}
+{% include list-simple-graphdefinitions-en.xhtml %}
 
 -->
 <!--
@@ -109,7 +109,7 @@ The Following MessageDefinition and GraphDefinition can be used to formally defi
 
 Da Vinci Notification Bundles such as these examples can be assembled based on any of the above definitions.
 
-{% include list-simple-bundles.xhtml %}
+{% include list-simple-bundles-en.xhtml %}
 
 ### Pushing Unsolicited Admit/Discharge/Transfer Notification
 
