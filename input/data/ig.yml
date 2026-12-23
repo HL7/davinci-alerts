@@ -1,425 +1,336 @@
 resourceType: ImplementationGuide
 id: hl7.fhir.us.davinci-alerts
 extension:
-- url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-  valueCode: trial-use
-- url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
-  valueInteger: 2
-- url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
-  valueCode: inm
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+    valueCode: trial-use
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
+    valueInteger: 2
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
+    valueCode: inm
 url: http://hl7.org/fhir/us/davinci-alerts/ImplementationGuide/hl7.fhir.us.davinci-alerts
 version: 1.1.0
 name: DaVinciUnsolicitedNotifications
 title: Da Vinci Unsolicited Notifications
 status: active
-date: '2025-03-24'
+date: "2025-03-24"
 publisher: HL7 International / Infrastructure And Messaging
 contact:
-- name: HL7 International / Infrastructure And Messaging
-  telecom:
-  - system: url
-    value: http://www.hl7.org/Special/committees/inm
-  - system: email
-    value: inm@lists.hl7.org
-description: "This implementation guide describes a method for the communication of\
-  \ relevant notifications to support the real-time exchange of information that impacts\
-  \ patient care and value based or risk based services. Providers and Payers may\
-  \ need to be notified when activities occur that impact a patient\u2019s care. This\
-  \ may be as traditional as a notification of an admission or transfer to or discharge\
-  \ from a care setting. It also includes notifications about changes in treatment\
-  \ such as a new or different medication, or changes in patient status like a new\
-  \ diagnosis. These notifications provide information that can improve care management\
-  \ and care coordination as well as act as the trigger for quality programs and other\
-  \ patient focused activities (for example, risk adjustment). By allowing the patient\u2019\
-  s healthcare providers to be better informed and able to take actions and intervene\
-  \ earlier, the twin goals of better patient care and reduced cost of care may be\
-  \ met."
+  - name: HL7 International / Infrastructure And Messaging
+    telecom:
+      - system: url
+        value: http://www.hl7.org/Special/committees/inm
+      - system: email
+        value: inm@lists.hl7.org
+description: This implementation guide describes a method for the communication of relevant notifications to support the real-time exchange of information that impacts patient care and value based or risk based services. Providers and Payers may need to be notified when activities occur that impact a patient’s care. This may be as traditional as a notification of an admission or transfer to or discharge from a care setting. It also includes notifications about changes in treatment such as a new or different medication, or changes in patient status like a new diagnosis. These notifications provide information that can improve care management and care coordination as well as act as the trigger for quality programs and other patient focused activities (for example, risk adjustment). By allowing the patient’s healthcare providers to be better informed and able to take actions and intervene earlier, the twin goals of better patient care and reduced cost of care may be met.
 jurisdiction:
-- coding:
-  - code: US
-    system: urn:iso:std:iso:3166
-copyright: Used by permission of HL7 International, all rights reserved Creative Commons
-  License
+  - coding:
+      - code: US
+        system: urn:iso:std:iso:3166
+copyright: Used by permission of HL7 International, all rights reserved Creative Commons License
 packageId: hl7.fhir.us.davinci-alerts
 license: CC0-1.0
 fhirVersion:
-- 4.0.1
+  - 4.0.1
 dependsOn:
-- id: uscore7
-  packageId: hl7.fhir.us.core
-  uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
-  version: 7.0.0
-  extension:
-  - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
-    valueMarkdown: 'Needed for systems supporting USCDI v4
-
-      '
-- id: uscore6
-  packageId: hl7.fhir.us.core.v610
-  uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
-  version: 6.1.0
-  extension:
-  - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
-    valueMarkdown: 'Needed for systems supporting USCDI v3
-
-      '
-- id: uscore3
-  packageId: hl7.fhir.us.core.v311
-  uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
-  version: 3.1.1
-  extension:
-  - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
-    valueMarkdown: 'Needed for systems supporting USCDI v1
-
-      '
-- id: hrex
-  packageId: hl7.fhir.us.davinci-hrex
-  uri: http://hl7.org/fhir/us/davinci-hrex/ImplementationGuide/hl7.fhir.us.davinci-hrex
-  version: 1.1.0
+  - id: uscore7
+    packageId: hl7.fhir.us.core
+    uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
+    version: 7.0.0
+    extension:
+      - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
+        valueMarkdown: |
+          Needed for systems supporting USCDI v4
+  - id: uscore6
+    packageId: hl7.fhir.us.core.v610
+    uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
+    version: 6.1.0
+    extension:
+      - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
+        valueMarkdown: |
+          Needed for systems supporting USCDI v3
+  - id: uscore3
+    packageId: hl7.fhir.us.core.v311
+    uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
+    version: 3.1.1
+    extension:
+      - url: http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.dependsOn.reason
+        valueMarkdown: |
+          Needed for systems supporting USCDI v1
+  - id: hrex
+    packageId: hl7.fhir.us.davinci-hrex
+    uri: http://hl7.org/fhir/us/davinci-hrex/ImplementationGuide/hl7.fhir.us.davinci-hrex
+    version: 1.1.0
 definition:
   grouping:
-  - id: BaseDaVinciNotificationProfiles
-    name: Base Da Vinci Notification Profiles
-    description: These define the base constraints on FHIR resources for systems conforming
-      to this implementation guide. Other Da Vinci Notification Profiles are based
-      on them.
-  - id: DaVinciADTNotificationProfiles
-    name: Da Vinci Admission/Discharge/Transfer Notification Profiles
-    description: Operations associated with admission/discharge/transfer notifications
-  - id: ValueSets
-    name: 'Terminology: Value Sets'
-    description: These define sets of codes used by systems conforming to this implementation
-      guide.
-  - id: CodeSystems
-    name: 'Terminology: Code Systems'
-    description: 'These define new code systems used by systems conforming to this
-      implementation guide.
+    - id: BaseDaVinciNotificationProfiles
+      name: Base Da Vinci Notification Profiles
+      description: These define the base constraints on FHIR resources for systems conforming to this implementation guide. Other Da Vinci Notification Profiles are based on them.
+    - id: DaVinciADTNotificationProfiles
+      name: Da Vinci Admission/Discharge/Transfer Notification Profiles
+      description: Operations associated with admission/discharge/transfer notifications
+    - id: ValueSets
+      name: 'Terminology: Value Sets'
+      description: These define sets of codes used by systems conforming to this implementation guide.
+    - id: CodeSystems
+      name: 'Terminology: Code Systems'
+      description: |-
+        These define new code systems used by systems conforming to this implementation guide.
+        *The code systems defined here are not part of the base FHIR specification and future versions of this guide will migrate them to VSAC or another standard centralized US Realm terminology authority.*
+    - id: BundleExamples
+      name: Bundle Examples
+      description: These are Bundle example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.
+    - id: CapabilityStatement
+      name: CapabilityStatements
+      description: |-
+        There are **3 Capability Statements** defining computable definitions of FHIR conformance expectations of the RESTful transactions and specific profiles for each of the Da Vinci Notification Roles. They provide the base conformance rules that may be used for system compatibility testing, code generation, or as the basis for a conformance assessment.
 
-      *The code systems defined here are not part of the base FHIR specification and
-      future versions of this guide will migrate them to VSAC or another standard
-      centralized US Realm terminology authority.*'
-  - id: BundleExamples
-    name: Bundle Examples
-    description: These are Bundle example instances that show what data produced and
-      consumed by systems conforming with this implementation guide might look like.
-  - id: CapabilityStatement
-    name: CapabilityStatements
-    description: "There are **3 Capability Statements** defining computable definitions\
-      \ of FHIR conformance expectations of the RESTful transactions and specific\
-      \ profiles for each of the Da Vinci Notification Roles. They provide the base\
-      \ conformance rules that may be used for system compatibility testing, code\
-      \ generation, or as the basis for a conformance assessment.\n\nThe following\
-      \ table summarizes how these CapabilityStatements applies to the Da Vinci Notification\
-      \ Roles\n\n |Role|server-mode|client-mode|\n | --- | :---: | :---: |\n |Sender\
-      \ |-| Da Vinci Notification Sender|\n |Intermediary |Da Vinci Notification Receiver|\
-      \ Da Vinci Notification Forwarder|\n |Recipient |Da Vinci Notification Receiver\
-      \ |-|\n {: .grid}"
+        The following table summarizes how these CapabilityStatements applies to the Da Vinci Notification Roles
+
+         |Role|server-mode|client-mode|
+         | --- | :---: | :---: |
+         |Sender |-| Da Vinci Notification Sender|
+         |Intermediary |Da Vinci Notification Receiver| Da Vinci Notification Forwarder|
+         |Recipient |Da Vinci Notification Receiver |-|
+         {: .grid}
   resource:
-  - reference:
-      reference: Bundle/admit-notification-intermediate-translate-bundle
-    description: Admit Notification Intermediate Translate Bundle example
-    name: Admit Notification Intermediate Translate Bundle
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
-  - reference:
-      reference: Bundle/admit-notification-intermediate-transmit-bundle
-    description: Admit Notification Intermediate Transmit Bundle example
-    name: Admit Notification Intermediate Transmit Bundle
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
-  - reference:
-      reference: Bundle/admit-notification-message-bundle-01
-    description: Admit Notification Message Bundle example
-    name: Admit Notification Message Bundle 01
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
-  - reference:
-      reference: Bundle/admit-notification-message-bundle-02
-    description: This Admit Notification Message Bundle example illustrates referencing
-      a Device for the author and sender in the MessageHeader.
-    name: Admit Notification Message Bundle 02
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
-  - reference:
-      reference: StructureDefinition/admit-notification-messageheader
-    description: The Da Vinci Admit Notification MessageHeader Profile builds on the
-      [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html)
-      and sets minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html)
-      resource to record the necessary context for Da Vinci admit notification messaging
-      scenario.  The event code is "notification-admit" and the focus of the event
-      is the Encounter.
-    exampleBoolean: false
-    name: Da Vinci Admit Notification MessageHeader Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: StructureDefinition/adt-notification-condition
-    description: The Da Vinci Admit/Discharge/Transfer Notification Condition Profile
-      is based on the US Core Condition Encounter Diagnosis Profile and and complies
-      with US Core versions 3.1.1, 6.1.0, and 7.0.0. It adds the mandatory `Condition.encounter`
-      element which references the [Da Vinci Admit/Discharge/Transfer Notification
-      Encounter Profile](StructureDefinition-adt-notification-encounter.html) in the
-      same message Bundle.
-    exampleBoolean: false
-    name: Da Vinci Admit/Discharge/Transfer Notification Condition Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: StructureDefinition/adt-notification-coverage
-    description: 'The Da Vinci Admit/Discharge/Transfer Notification Coverage Profile
-      is based on the [HRex Coverage Profile](http://build.fhir.org/ig/HL7/davinci-ehrx/StructureDefinition-hrex-coverage.html)
-      and constrains the Patient resource referenced by the `Coverage.beneficiary`
-      element to be found in the same message Bundle.
+    - reference:
+        reference: Bundle/admit-notification-intermediate-translate-bundle
+      description: Admit Notification Intermediate Translate Bundle example
+      name: Admit Notification Intermediate Translate Bundle
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
+    - reference:
+        reference: Bundle/admit-notification-intermediate-transmit-bundle
+      description: Admit Notification Intermediate Transmit Bundle example
+      name: Admit Notification Intermediate Transmit Bundle
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
+    - reference:
+        reference: Bundle/admit-notification-message-bundle-01
+      description: Admit Notification Message Bundle example
+      name: Admit Notification Message Bundle 01
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
+    - reference:
+        reference: Bundle/admit-notification-message-bundle-02
+      description: This Admit Notification Message Bundle example illustrates referencing a Device for the author and sender in the MessageHeader.
+      name: Admit Notification Message Bundle 02
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
+    - reference:
+        reference: StructureDefinition/admit-notification-messageheader
+      description: The Da Vinci Admit Notification MessageHeader Profile builds on the [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html) and sets minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html) resource to record the necessary context for Da Vinci admit notification messaging scenario.  The event code is "notification-admit" and the focus of the event is the Encounter.
+      exampleBoolean: false
+      name: Da Vinci Admit Notification MessageHeader Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: StructureDefinition/adt-notification-condition
+      description: The Da Vinci Admit/Discharge/Transfer Notification Condition Profile is based on the US Core Condition Encounter Diagnosis Profile and and complies with US Core versions 3.1.1, 6.1.0, and 7.0.0. It adds the mandatory `Condition.encounter` element which references the [Da Vinci Admit/Discharge/Transfer Notification Encounter Profile](StructureDefinition-adt-notification-encounter.html) in the same message Bundle.
+      exampleBoolean: false
+      name: Da Vinci Admit/Discharge/Transfer Notification Condition Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: StructureDefinition/adt-notification-coverage
+      description: |-
+        The Da Vinci Admit/Discharge/Transfer Notification Coverage Profile is based on the [HRex Coverage Profile](http://build.fhir.org/ig/HL7/davinci-ehrx/StructureDefinition-hrex-coverage.html) and constrains the Patient resource referenced by the `Coverage.beneficiary` element to be found in the same message Bundle.
+        The Da Vinci Admit/Discharge/Transfer Notification Coverage Profile is based on the US Core Coverage Profile and complies with US Core versions 6.1.0, and 7.0.0.  It constrains the resources referenced by the `Coverage.beneficiary` element to the US Core Patient Profile. It also constrains the referenced resource to be an entry in the message Bundle that it populates.
+      exampleBoolean: false
+      name: Da Vinci Admit/Discharge/Transfer Notification Coverage Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: StructureDefinition/adt-notification-encounter
+      description: The Da Vinci Admit/Discharge/Transfer Notification Encounter Profile is based on the US Core Encounter Profile and complies with US Core versions 3.1.1, 6.1.0, and 7.0.0.  It constrains the resources referenced by the `Encounter.Subject` to the US Core Patient Profile ,`Encounter.participant.individual` to the US Core Practitioner Profile and `Encounter.Location` to the US Core Location Profile. It also constrains these referenced resources to be entries in the message Bundle that it populates.
+      exampleBoolean: false
+      name: Da Vinci Admit/Discharge/Transfer Notification Encounter Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: StructureDefinition/discharge-notification-messageheader
+      description: The Da Vinci Discharge Notification MessageHeader Profile  builds on  the [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html) and sets  minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html) resource to record the necessary context for Da Vinci discharge notification messaging scenario.  The event code is "notification-discharge" and the focus of the event is the Encounter.
+      exampleBoolean: false
+      name: Da Vinci Discharge Notification MessageHeader Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: CodeSystem/notification-event
+      description: Concepts describing the purpose of the Da Vinci Unsolicited Notification. Note these concepts are 'pre-coordinated' to represent the concept of notification message *AND* the event that triggers the notification.
+      exampleBoolean: false
+      name: Da Vinci Event CodeSystem Notification
+      groupingId: CodeSystems
+    - reference:
+        reference: ValueSet/notification-admit-event
+      description: Concepts describing Da Vinci Unsolicited Admit Notification notification events.
+      exampleBoolean: false
+      name: Da Vinci Notification Admit Event ValueSet
+      groupingId: ValueSets
+    - reference:
+        reference: ValueSet/notification-discharge-event
+      description: Concepts describing Da Vinci Unsolicited Notification discharge notification events.
+      exampleBoolean: false
+      name: Da Vinci Notification Discharge Event ValueSet
+      groupingId: ValueSets
+    - reference:
+        reference: ValueSet/notification-event
+      description: Concepts describing the purpose of the Da Vinci Unsolicited Notification.
+      exampleBoolean: false
+      name: Da Vinci Notification Event ValueSet
+      groupingId: ValueSets
+    - reference:
+        reference: ValueSet/notification-transfer-event
+      description: Concepts describing Da Vinci Unsolicited Notification transfer notification events.
+      exampleBoolean: false
+      name: Da Vinci Notification Transfer Event ValueSet
+      groupingId: ValueSets
+    - reference:
+        reference: StructureDefinition/notifications-bundle
+      description: The Da Vinci Notifications Bundle Profile constrains the FHIR [Bundle](http://hl7.org/fhir/R4/bundle.html) resource to the Da Vinci notification messaging framework.
+      exampleBoolean: false
+      name: Da Vinci Notifications Bundle Profile
+      groupingId: BaseDaVinciNotificationProfiles
+    - reference:
+        reference: StructureDefinition/notifications-messageheader
+      description: The Da Vinci Notifications MessageHeader Profile sets minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html) resource to record the necessary context for Da Vinci notification messaging using FHIR resources.  It references the focus of the use case event or request as well as other information related to the action typically transmitted in a [Bundle](http://hl7.org/fhir/R4/bundle.html) resource in which the MessageHeader resource instance is the first resource in the Bundle.
+      exampleBoolean: false
+      name: Da Vinci Notifications MessageHeader Profile
+      groupingId: BaseDaVinciNotificationProfiles
+    - reference:
+        reference: StructureDefinition/transfer-notification-messageheader
+      description: The Da Vinci Transfer Notification MessageHeader Profile builds on the [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html) and sets minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html) resource to record the necessary context for Da Vinci transfer notification messaging scenario.  The event code is "notification-transfer" and the focus of the event is the Encounter.
+      exampleBoolean: false
+      name: Da Vinci Transfer Notification MessageHeader Profile
+      groupingId: DaVinciADTNotificationProfiles
+    - reference:
+        reference: ConceptMap/direct-alerts
+      description: |
+        Since May 1, 2021 CMS requires that hospitals send notifications electronically for admit, transfer and discharge events to the patient's care team members, for which most implementations currently use V2 ADT messages. As a result DirectTrust, a consensus body of forty organizations and individuals representing the care continuum, collaborated in creating an Implementation Guide using Direct Secure Messaging for both senders and receivers. The Event Notifications via the Direct Standard® defines the necessary data element to cover the CMS rules, maps those to the V2 elements in several ADT message structures and provides the value sets for coded elements.
 
-      The Da Vinci Admit/Discharge/Transfer Notification Coverage Profile is based
-      on the US Core Coverage Profile and complies with US Core versions 6.1.0, and
-      7.0.0.  It constrains the resources referenced by the `Coverage.beneficiary`
-      element to the US Core Patient Profile. It also constrains the referenced resource
-      to be an entry in the message Bundle that it populates.'
-    exampleBoolean: false
-    name: Da Vinci Admit/Discharge/Transfer Notification Coverage Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: StructureDefinition/adt-notification-encounter
-    description: The Da Vinci Admit/Discharge/Transfer Notification Encounter Profile
-      is based on the US Core Encounter Profile and complies with US Core versions
-      3.1.1, 6.1.0, and 7.0.0.  It constrains the resources referenced by the `Encounter.Subject`
-      to the US Core Patient Profile ,`Encounter.participant.individual` to the US
-      Core Practitioner Profile and `Encounter.Location` to the US Core Location Profile.
-      It also constrains these referenced resources to be entries in the message Bundle
-      that it populates.
-    exampleBoolean: false
-    name: Da Vinci Admit/Discharge/Transfer Notification Encounter Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: StructureDefinition/discharge-notification-messageheader
-    description: The Da Vinci Discharge Notification MessageHeader Profile  builds
-      on  the [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html)
-      and sets  minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html)
-      resource to record the necessary context for Da Vinci discharge notification
-      messaging scenario.  The event code is "notification-discharge" and the focus
-      of the event is the Encounter.
-    exampleBoolean: false
-    name: Da Vinci Discharge Notification MessageHeader Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: CodeSystem/notification-event
-    description: Concepts describing the purpose of the Da Vinci Unsolicited Notification.
-      Note these concepts are 'pre-coordinated' to represent the concept of notification
-      message *AND* the event that triggers the notification.
-    exampleBoolean: false
-    name: Da Vinci Event CodeSystem Notification
-    groupingId: CodeSystems
-  - reference:
-      reference: ValueSet/notification-admit-event
-    description: Concepts describing Da Vinci Unsolicited Admit Notification notification
-      events.
-    exampleBoolean: false
-    name: Da Vinci Notification Admit Event ValueSet
-    groupingId: ValueSets
-  - reference:
-      reference: ValueSet/notification-discharge-event
-    description: Concepts describing Da Vinci Unsolicited Notification discharge notification
-      events.
-    exampleBoolean: false
-    name: Da Vinci Notification Discharge Event ValueSet
-    groupingId: ValueSets
-  - reference:
-      reference: ValueSet/notification-event
-    description: Concepts describing the purpose of the Da Vinci Unsolicited Notification.
-    exampleBoolean: false
-    name: Da Vinci Notification Event ValueSet
-    groupingId: ValueSets
-  - reference:
-      reference: ValueSet/notification-transfer-event
-    description: Concepts describing Da Vinci Unsolicited Notification transfer notification
-      events.
-    exampleBoolean: false
-    name: Da Vinci Notification Transfer Event ValueSet
-    groupingId: ValueSets
-  - reference:
-      reference: StructureDefinition/notifications-bundle
-    description: The Da Vinci Notifications Bundle Profile constrains the FHIR [Bundle](http://hl7.org/fhir/R4/bundle.html)
-      resource to the Da Vinci notification messaging framework.
-    exampleBoolean: false
-    name: Da Vinci Notifications Bundle Profile
-    groupingId: BaseDaVinciNotificationProfiles
-  - reference:
-      reference: StructureDefinition/notifications-messageheader
-    description: The Da Vinci Notifications MessageHeader Profile sets minimum expectations
-      for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html) resource
-      to record the necessary context for Da Vinci notification messaging using FHIR
-      resources.  It references the focus of the use case event or request as well
-      as other information related to the action typically transmitted in a [Bundle](http://hl7.org/fhir/R4/bundle.html)
-      resource in which the MessageHeader resource instance is the first resource
-      in the Bundle.
-    exampleBoolean: false
-    name: Da Vinci Notifications MessageHeader Profile
-    groupingId: BaseDaVinciNotificationProfiles
-  - reference:
-      reference: StructureDefinition/transfer-notification-messageheader
-    description: The Da Vinci Transfer Notification MessageHeader Profile builds on
-      the [Da Vinci Notifications MessageHeader Profile](StructureDefinition-notifications-messageheader.html)
-      and sets minimum expectations for the FHIR [MessageHeader](http://hl7.org/fhir/R4/messageheader.html)
-      resource to record the necessary context for Da Vinci transfer notification
-      messaging scenario.  The event code is "notification-transfer" and the focus
-      of the event is the Encounter.
-    exampleBoolean: false
-    name: Da Vinci Transfer Notification MessageHeader Profile
-    groupingId: DaVinciADTNotificationProfiles
-  - reference:
-      reference: ConceptMap/direct-alerts
-    description: "Since May 1, 2021 CMS requires that hospitals send notifications\
-      \ electronically for admit, transfer and discharge events to the patient's care\
-      \ team members, for which most implementations currently use V2 ADT messages.\
-      \ As a result DirectTrust, a consensus body of forty organizations and individuals\
-      \ representing the care continuum, collaborated in creating an Implementation\
-      \ Guide using Direct Secure Messaging for both senders and receivers. The Event\
-      \ Notifications via the Direct Standard\xAE defines the necessary data element\
-      \ to cover the CMS rules, maps those to the V2 elements in several ADT message\
-      \ structures and provides the value sets for coded elements.\n\nThese V2 elements\
-      \ have been mapped them to their respective location in this DaVinci FHIR IG\
-      \ for the Admit-Transfer-Discharge Use case. In addition, the value set concepts\
-      \ between the two product families have been mapped, where possible.\n\nThis\
-      \ ConceptMap summarizes the Direct ADT message to the Da Vinci Notification\
-      \ Terminology Mappings. Complete mappings can be downloaded as an excel file\
-      \ at https://hl7.org/fhir/us/davinci-alerts/tables/DirectToDaVinciMap.xlsx.\n"
-    exampleBoolean: false
-    name: Direct ADT to Da Vinci Alerts ConceptMap
-  - reference:
-      reference: Bundle/discharge-notification-message-bundle-01
-    description: Discharge Notification Message Bundle example
-    name: Discharge Notification Message Bundle
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
-  - reference:
-      reference: CapabilityStatement/notification-forwarder
-    description: This CapabilityStatement describes the expected capabilities of a
-      Da Vinci Intermediary when forwarding Unsolicited Notifications transacted with
-      the `$process-message` in the client mode.
-    exampleBoolean: false
-    name: Notification Forwarder CapabilityStatement
-    groupingId: CapabilityStatement
-  - reference:
-      reference: CapabilityStatement/notification-receiver
-    description: This CapabilityStatement describes the expected capabilities of a
-      server that is capable of receiving a Da Vinci Unsolicited Notification transacted
-      with the `$process-message` operation.
-    exampleBoolean: false
-    name: Notification Receiver CapabilityStatement
-    groupingId: CapabilityStatement
-  - reference:
-      reference: CapabilityStatement/notification-sender
-    description: This CapabilityStatement describes the expected capabilities of a
-      Da Vinci Sender when sending Unsolicited Notifications transacted with the `$process-message`
-      in the client mode.
-    exampleBoolean: false
-    name: Notification Sender CapabilityStatement
-    groupingId: CapabilityStatement
-  - reference:
-      reference: Bundle/transfer-notification-message-bundle-01
-    description: Transfer Notification Message Bundle example
-    name: Transfer Notification Message Bundle
-    exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
-    groupingId: BundleExamples
+        These V2 elements have been mapped them to their respective location in this DaVinci FHIR IG for the Admit-Transfer-Discharge Use case. In addition, the value set concepts between the two product families have been mapped, where possible.
+
+        This ConceptMap summarizes the Direct ADT message to the Da Vinci Notification Terminology Mappings. Complete mappings can be downloaded as an excel file at https://hl7.org/fhir/us/davinci-alerts/tables/DirectToDaVinciMap.xlsx.
+      exampleBoolean: false
+      name: Direct ADT to Da Vinci Alerts ConceptMap
+    - reference:
+        reference: Bundle/discharge-notification-message-bundle-01
+      description: Discharge Notification Message Bundle example
+      name: Discharge Notification Message Bundle
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
+    - reference:
+        reference: CapabilityStatement/notification-forwarder
+      description: This CapabilityStatement describes the expected capabilities of a Da Vinci Intermediary when forwarding Unsolicited Notifications transacted with the `$process-message` in the client mode.
+      exampleBoolean: false
+      name: Notification Forwarder CapabilityStatement
+      groupingId: CapabilityStatement
+    - reference:
+        reference: CapabilityStatement/notification-receiver
+      description: This CapabilityStatement describes the expected capabilities of a server that is capable of receiving a Da Vinci Unsolicited Notification transacted with the `$process-message` operation.
+      exampleBoolean: false
+      name: Notification Receiver CapabilityStatement
+      groupingId: CapabilityStatement
+    - reference:
+        reference: CapabilityStatement/notification-sender
+      description: This CapabilityStatement describes the expected capabilities of a Da Vinci Sender when sending Unsolicited Notifications transacted with the `$process-message` in the client mode.
+      exampleBoolean: false
+      name: Notification Sender CapabilityStatement
+      groupingId: CapabilityStatement
+    - reference:
+        reference: Bundle/transfer-notification-message-bundle-01
+      description: Transfer Notification Message Bundle example
+      name: Transfer Notification Message Bundle
+      exampleCanonical: http://hl7.org/fhir/us/davinci-alerts/StructureDefinition/notifications-bundle
+      groupingId: BundleExamples
   page:
     nameUrl: toc.html
     title: Table of Contents
     generation: html
     page:
-    - nameUrl: index.html
-      title: Home
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: scope.html
-      title: Scope and Usage
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: roles.html
-      title: Roles and Actors
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: workflow.html
-      title: Workflow
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: guidance.html
-      title: Framework
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: trial-use
-    - nameUrl: usecases.html
-      title: Admit/Discharge/Transfer Use Case
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: trial-use
-    - nameUrl: security.html
-      title: Privacy, Safety, and Security
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: trial-use
-    - nameUrl: downloads.html
-      title: Downloads
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: changes.html
-      title: Change Log
-      generation: markdown
-      extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: informative
-    - nameUrl: ImplementationGuide-hl7.fhir.us.davinci-alerts.html
-      title: Unsolicited Notification ImplementationGuide Resource
-      generation: markdown
+      - nameUrl: index.html
+        title: Home
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: scope.html
+        title: Scope and Usage
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: roles.html
+        title: Roles and Actors
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: workflow.html
+        title: Workflow
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: guidance.html
+        title: Framework
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: trial-use
+      - nameUrl: usecases.html
+        title: Admit/Discharge/Transfer Use Case
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: trial-use
+      - nameUrl: security.html
+        title: Privacy, Safety, and Security
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: trial-use
+      - nameUrl: downloads.html
+        title: Downloads
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: changes.html
+        title: Change Log
+        generation: markdown
+        extension:
+          - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+            valueCode: informative
+      - nameUrl: ImplementationGuide-hl7.fhir.us.davinci-alerts.html
+        title: Unsolicited Notification ImplementationGuide Resource
+        generation: markdown
   parameter:
-  - code: copyrightyear
-    value: 2024+
-  - code: releaselabel
-    value: STU 1.1
-  - code: path-resource
-    value: input/resources
-  - code: path-resource
-    value: fsh-generated/resources
-  - code: path-pages
-    value: input/pagecontent
-  - code: path-pages
-    value: input/intro-notes
-  - code: path-pages
-    value: fsh-generated/includes
-  - code: path-expansion-params
-    value: ../../input/_resources/exp-params.json
-  - code: path-data
-    value: input/resources-yaml
-  - code: active-tables
-    value: 'false'
-  - code: apply-contact
-    value: 'true'
-  - code: apply-jurisdiction
-    value: 'true'
-  - code: apply-publisher
-    value: 'true'
-  - code: apply-version
-    value: 'true'
-  - code: show-inherited-invariants
-    value: 'true'
-  - code: usage-stats-opt-out
-    value: 'true'
-  - code: tabbed-snapshots
-    value: 'false'
-  - code: validation
-    value: check-aggregation
-  - code: auto-oid-root
-    value: 2.16.840.1.113883.4.642.40.47
-  - code: path-history
-    value: http://hl7.org/fhir/us/davinci-alerts/history.html
+    - code: copyrightyear
+      value: 2024+
+    - code: releaselabel
+      value: STU 1.1
+    - code: path-resource
+      value: input/resources
+    - code: path-resource
+      value: fsh-generated/resources
+    - code: path-expansion-params
+      value: ../../input/_resources/exp-params.json
+    - code: path-data
+      value: input/resources-yaml
+    - code: active-tables
+      value: "false"
+    - code: apply-contact
+      value: "true"
+    - code: apply-jurisdiction
+      value: "true"
+    - code: apply-publisher
+      value: "true"
+    - code: apply-version
+      value: "true"
+    - code: show-inherited-invariants
+      value: "true"
+    - code: usage-stats-opt-out
+      value: "true"
+    - code: tabbed-snapshots
+      value: "false"
+    - code: validation
+      value: check-aggregation
+    - code: auto-oid-root
+      value: 2.16.840.1.113883.4.642.40.47
+    - code: path-history
+      value: http://hl7.org/fhir/us/davinci-alerts/history.html
