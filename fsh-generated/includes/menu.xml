@@ -14,7 +14,7 @@
     <a href="index.html">IG Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Background
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Background
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -27,7 +27,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Specification
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Specification
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -52,7 +52,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">FHIR Artifacts
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">FHIR Artifacts
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -83,7 +83,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Base Specs
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Base Specs
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -105,7 +105,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Support
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Support
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
