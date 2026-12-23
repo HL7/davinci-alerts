@@ -137,17 +137,8 @@ groups:
 
   CapabilityStatement:
     name: CapabilityStatements
-    description: |-
-     There are **3 Capability Statements** defining computable definitions of FHIR conformance expectations of the RESTful transactions and specific profiles for each of the Da Vinci Notification Roles. They provide the base conformance rules that may be used for system compatibility testing, code generation, or as the basis for a conformance assessment.
-
-     The following table summarizes how these CapabilityStatements applies to the Da Vinci Notification Roles
-
-      |Role|server-mode|client-mode|
-      | --- | :---: | :---: |
-      |Sender |-| Da Vinci Notification Sender|
-      |Intermediary |Da Vinci Notification Receiver| Da Vinci Notification Forwarder|
-      |Recipient |Da Vinci Notification Receiver |-|
-      {: .grid}
+    description: >-
+      These 3 CapabilityStatements define the FHIR conformance expectations of the RESTful transactions and specific profiles for each of the Da Vinci Notification roles. They provide the base conformance rules that can be used for system compatibility testing, code generation, or as the basis for a conformance assessment. The Roles and Actors page summarizes how they apply to each role.
     resources:
       - CapabilityStatement/notification-sender
       - CapabilityStatement/notification-receiver
@@ -232,8 +223,6 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
     - input/resources
     - fsh-generated/resources
   path-expansion-params: '../../input/_resources/exp-params.json'  # for using US ed of SNOMED
-  path-data:
-    - input/resources-yaml
   active-tables: false
   apply-contact: true
   apply-jurisdiction: true

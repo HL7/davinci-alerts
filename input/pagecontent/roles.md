@@ -15,6 +15,15 @@
 
 See the Da Vinci Notifications [Capability Statements] for details on the RESTful transactions and specific profiles applicable to each of these actors.
 
+The following table summarizes how these CapabilityStatements apply to the Da Vinci Notification roles:
+
+|Role|server-mode|client-mode|
+|---|:---:|:---:|
+|Sender|-|Da Vinci Notification Sender|
+|Intermediary|Da Vinci Notification Receiver|Da Vinci Notification Forwarder|
+|Recipient|Da Vinci Notification Receiver|-|
+{: .grid}
+
 ### Actors
 
 </div>

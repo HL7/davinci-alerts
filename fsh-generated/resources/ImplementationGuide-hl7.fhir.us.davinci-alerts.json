@@ -128,7 +128,7 @@
       {
         "id": "CapabilityStatement",
         "name": "CapabilityStatements",
-        "description": "There are **3 Capability Statements** defining computable definitions of FHIR conformance expectations of the RESTful transactions and specific profiles for each of the Da Vinci Notification Roles. They provide the base conformance rules that may be used for system compatibility testing, code generation, or as the basis for a conformance assessment.\n\nThe following table summarizes how these CapabilityStatements applies to the Da Vinci Notification Roles\n\n |Role|server-mode|client-mode|\n | --- | :---: | :---: |\n |Sender |-| Da Vinci Notification Sender|\n |Intermediary |Da Vinci Notification Receiver| Da Vinci Notification Forwarder|\n |Recipient |Da Vinci Notification Receiver |-|\n {: .grid}"
+        "description": "These 3 CapabilityStatements define the FHIR conformance expectations of the RESTful transactions and specific profiles for each of the Da Vinci Notification roles. They provide the base conformance rules that can be used for system compatibility testing, code generation, or as the basis for a conformance assessment. The Roles and Actors page summarizes how they apply to each role."
       }
     ],
     "resource": [
@@ -470,10 +470,6 @@
       {
         "code": "path-expansion-params",
         "value": "../../input/_resources/exp-params.json"
-      },
-      {
-        "code": "path-data",
-        "value": "input/resources-yaml"
       },
       {
         "code": "active-tables",
