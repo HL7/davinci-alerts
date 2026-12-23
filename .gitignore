@@ -21,3 +21,5 @@ SUSHI-GENERATED-FILES.mdv
 # Written to the repo root by the build script and the IG Publisher
 /ImplementationGuide-*.json
 /Requirements-fromNarrative.json
+# Jira spec file proposal; the master copy is in HL7/JIRA-Spec-Artifacts
+/FHIR-us-davinci-alerts.xml

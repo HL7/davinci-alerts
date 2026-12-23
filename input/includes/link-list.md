@@ -11,7 +11,7 @@
 [Bundle Admit Notification Message Bundle 01]: Bundle-admit-notification-message-bundle-01.html
 [Bundle Discharge Notification Message Bundle 01]: Bundle-discharge-notification-message-bundle-01.html
 [Bundle]: {{site.data.fhir.path}}bundle.html
-[Capability Statements]: artifacts.html#1
+[Capability Statements]: artifacts.html#6
 [Da Vinci Admit Notification Message Definition]: MessageDefinition-notification-admit.html
 [Da Vinci Discharge Notification Message Definition]: MessageDefinition-notification-discharge.html
 [Da Vinci Health Record Exchange (HRex)]: http://hl7.org/fhir/us/davinci-hrex/index.html
