@@ -1,4 +1,4 @@
-
+{% comment %} Starts with Liquid, not '<': the CI build copies page sources to the output root and rejects files that start with '<'. {% endcomment %}
 <div class="strike" markdown="1">
 
 ### Roles

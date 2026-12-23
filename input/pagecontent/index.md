@@ -1,13 +1,3 @@
-
-<!-- {% raw %}
-
-{% include whats-new-1.1.0-snapshot.md %} 
-
-Where possible, new and updated pre-publishing content are highlighted with green text and background - **This highlighting will be removed prior to publication**
-{:.new-content}
-
- {% endraw %} -->
-
 Key updates and detailed changes between this and prior versions are available on the [Change Log] page.
 {:.stu-note}
 
