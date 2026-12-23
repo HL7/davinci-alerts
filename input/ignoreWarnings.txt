@@ -63,7 +63,6 @@ There are multiple different potential matches for the url 'http://hl7.org/fhir/
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/core/StructureDefinition/us-core-provenance|7.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|7.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization|7.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
-Details for urn:uuid:0000016f-57cb-cdac-0000-00000000014a matching against profile http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner|%
 
 
 # 10 === The terminology server is trying to resolve a made-up coding system, `http://example.org/fhir/conditions`, for the made-up condition code "Examplitis", and `http://example.org/fhir/encounters` for "Examplotomy Encounter" which is used throughout the IG  demonstrate the transactions ===
@@ -84,7 +83,6 @@ INFORMATION: CodeSystem/notification-event: CodeSystem: Most code systems define
 
 # 13. === Since these profiles specify an aggregation mode(s) for the reference within a Bundle, the examples for them are entries in the Bundle examples ===
 
-The Implementation Guide contains no examples for this profile
 The Implementation Guide contains no explicitly linked examples for this profile
 
 # 14. === This discriminator type is inherited from a dependent profile (US Core) ===
@@ -105,6 +103,7 @@ WARNING: ConceptMap/direct-alerts: ConceptMap.group[12]: No Target Code System, 
 # 17. === The following code system is not discoverable because they are code systems in THO, but THO doesn't define the codes due to IP issues with AHA NUBC Patient Discharge Status Codes. These codes were checked manually. ===
 
 A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/nubc-UB92' could not be found, so the code cannot be validated
+%None of the codings provided are in the value set 'US Core Discharge Disposition' (http://hl7.org/fhir/us/core/ValueSet/us-core-discharge-disposition|7.0.0), and a coding is recommended to come from this value set (codes = http://terminology.hl7.org/CodeSystem/nubc-UB92#1)
 
 # 18. === This message refers to the FHIR R4 MessageHeader.language element which is not constrained in this IG. ===
 
@@ -127,10 +126,8 @@ There are multiple different potential matches for the url 'http://terminology.h
 
 # 20. === The following errors and warnings are inherited from from a dependent profile (US Core) and cannot be corrected in this IG ===
 
-ERROR: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0].extension[0]: Profile http://hl7.org/fhir/tools/StructureDefinition/additional-binding|0.4.1, Element matches more than one slice - key, purpose
-ERROR: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0]: Slice 'Extension.extension:purpose': a matching slice is required, but not found (from http://hl7.org/fhir/tools/StructureDefinition/additional-binding|0.4.1). Note that other slices are allowed in addition to this required slice
-ERROR: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0].extension[0].value.ofType(code): The Profile 'http://hl7.org/fhir/tools/StructureDefinition/additional-binding|0.4.1' definition allows for the type id but found type code
 WARNING: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained.%
+%Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/provenance-participant-type|1.0.0 from active ValueSet http://hl7.org/fhir/us/core/ValueSet/us-core-provenance-participant-type|7.0.0
 
 
 # 21. === Direct ADT to Da Vinci ConceptMap: within each group, the closest source concept is mapped as equivalent and the other source concepts as wider. The source code systems (LOINC notification codes and HL7 V2 tables 0001, 0200, and 0201) define no subsumption between these codes, so the inferred subsumption cannot be satisfied. The wider mappings are intentional. ===
@@ -145,3 +142,32 @@ The code L is mapped to official as 'equivalent', and C is mapped to official as
 The code S is mapped to anonymous as 'equivalent', and MSK is mapped to anonymous as 'source-is-narrower-than-target', which means that S should subsume MSK, but it does not
 The code PRN is mapped to home as 'equivalent', and ORN is mapped to home as 'source-is-narrower-than-target', which means that PRN should subsume ORN, but it does not
 The code PRN is mapped to home as 'equivalent', and VHN is mapped to home as 'source-is-narrower-than-target', which means that PRN should subsume VHN, but it does not
+
+# 22. === Da Vinci Warning: This guide depends on HRex 1.1.0, and the Base Specs menu links that version. Adding an HRex 1.2.0 menu item would misstate the dependency. The menu will be updated if a future version of this guide moves to HRex 1.2.0. ===
+
+WARNING: DA VINCI: The Base Specs menu item must have a child called HRex 1.2.0.
+
+# 23. === The expansion-params.xhtml fragment is generated from the path-expansion-params parameter (US Edition of SNOMED CT). The parameter is required; the fragment is not meant for display. ===
+
+%The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
+
+# 24. === Newer versions of US Core and HRex are available. This guide is paused; moving to newer dependency versions is deferred to a future version of the guide. ===
+
+%The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is%
+%The ImplementationGuide uses package hl7.fhir.us.davinci-hrex#1.1.0 released on 2024-12-10, but the most recent appropriate version is%
+
+# 25. === Inherited from the base FHIR R4 Encounter resource: Encounter.hospitalization.reAdmission has an unversioned example binding to the v2-0092 value set, which two terminology package versions define. This guide does not constrain the element. ===
+
+There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0092'. It might be a good idea to fix to the correct version%
+
+# 26. === These RFC 2119 keywords are normative statements written before the IG Publisher supported marking conformance clauses. If a future version of this guide is published, these phrases will be marked as conformance clauses. ===
+
+INFORMATION: en/CapabilityStatement-notification-forwarder.html: The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause%
+INFORMATION: en/CapabilityStatement-notification-receiver.html: The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause%
+INFORMATION: en/CapabilityStatement-notification-sender.html: The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause%
+INFORMATION: en/guidance.html: The html source contains the word 'SHOULD' but it is not in a text phrase marked as a conformance clause%
+INFORMATION: en/security.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause%
+
+# 27. === The examples primarily demonstrate the structure of the notification message Bundle; a sham Condition code is used. ===
+
+%None of the codings provided are in the value set 'US Core Condition Codes' (http://hl7.org/fhir/us/core/ValueSet/us-core-condition-code|7.0.0), and a coding is recommended to come from this value set (codes = http://example.org/fhir/conditions#1234)
