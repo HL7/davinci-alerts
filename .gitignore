@@ -13,3 +13,11 @@ publish.sh
 push_to_autobuild.sh
 SUSHI-GENERATED-FILES.mdv
 /my-notes/
+
+# Editor folders
+.clj-kondo/
+.lsp/
+
+# Written to the repo root by the build script and the IG Publisher
+/ImplementationGuide-*.json
+/Requirements-fromNarrative.json
