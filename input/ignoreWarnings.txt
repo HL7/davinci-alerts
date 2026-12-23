@@ -132,3 +132,16 @@ ERROR: StructureDefinition/adt-notification-condition: StructureDefinition.snaps
 ERROR: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0].extension[0].value.ofType(code): The Profile 'http://hl7.org/fhir/tools/StructureDefinition/additional-binding|0.4.1' definition allows for the type id but found type code
 WARNING: StructureDefinition/adt-notification-condition: StructureDefinition.snapshot.element[16].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained.%
 
+
+# 21. === Direct ADT to Da Vinci ConceptMap: within each group, the closest source concept is mapped as equivalent and the other source concepts as wider. The source code systems (LOINC notification codes and HL7 V2 tables 0001, 0200, and 0201) define no subsumption between these codes, so the inferred subsumption cannot be satisfied. The wider mappings are intentional. ===
+
+The code 86532-9 is mapped to notification-admit as 'equivalent', and 98141-5 is mapped to notification-admit as 'source-is-narrower-than-target', which means that 86532-9 should subsume 98141-5, but it does not
+The code 86532-9 is mapped to notification-admit as 'equivalent', and 79429-7 is mapped to notification-admit as 'source-is-narrower-than-target', which means that 86532-9 should subsume 79429-7, but it does not
+The code O is mapped to other as 'equivalent', and A is mapped to other as 'source-is-narrower-than-target', which means that O should subsume A, but it does not
+The code O is mapped to other as 'equivalent', and N is mapped to other as 'source-is-narrower-than-target', which means that O should subsume N, but it does not
+The code O is mapped to other as 'equivalent', and X is mapped to other as 'source-is-narrower-than-target', which means that O should subsume X, but it does not
+The code NOUSE is mapped to old as 'equivalent', and BAD is mapped to old as 'source-is-narrower-than-target', which means that NOUSE should subsume BAD, but it does not
+The code L is mapped to official as 'equivalent', and C is mapped to official as 'source-is-narrower-than-target', which means that L should subsume C, but it does not
+The code S is mapped to anonymous as 'equivalent', and MSK is mapped to anonymous as 'source-is-narrower-than-target', which means that S should subsume MSK, but it does not
+The code PRN is mapped to home as 'equivalent', and ORN is mapped to home as 'source-is-narrower-than-target', which means that PRN should subsume ORN, but it does not
+The code PRN is mapped to home as 'equivalent', and VHN is mapped to home as 'source-is-narrower-than-target', which means that PRN should subsume VHN, but it does not

@@ -41,7 +41,7 @@
                     "target": [
                         {
                             "code": "notification-admit",
-                            "equivalence": "equivalent"
+                            "equivalence": "wider"
                         }
                     ]
                 },
@@ -51,7 +51,7 @@
                     "target": [
                         {
                             "code": "notification-admit",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "Alerts terminology doesn't distinguish between in and out patients"
                         }
                     ]
@@ -83,15 +83,6 @@
                         {
                             "equivalence": "unmatched",
                             "comment": "In DaVinci the notifications are not differentiating between arrival and admit for ER - can expand the valueset, since binding is extensible"
-                        }
-                    ]
-                },
-                {
-                    "code": "86532-9",
-                    "display": "Admission notification",
-                    "target": [
-                        {
-                            "equivalence": "unmatched"
                         }
                     ]
                 },
@@ -449,7 +440,7 @@
                         {
                             "code": "other",
                             "display": "Other",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "Since the binding in USCorePatient is required, will have to map to \"other\""
                         }
                     ]
@@ -461,7 +452,7 @@
                         {
                             "code": "other",
                             "display": "Other",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "Since the binding in USCorePatient is required, will have to map to \"other\""
                         }
                     ]
@@ -473,7 +464,7 @@
                         {
                             "code": "other",
                             "display": "Other",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "Since the binding in USCorePatient is required, will have to map to \"other\""
                         }
                     ]
@@ -546,7 +537,7 @@
                         {
                             "code": "old",
                             "display": "Old",
-                            "equivalence": "equivalent"
+                            "equivalence": "wider"
                         }
                     ]
                 },
@@ -588,7 +579,8 @@
                         {
                             "code": "maiden",
                             "display": "Name changed for Marriage",
-                            "equivalence": "equivalent"
+                            "equivalence": "inexact",
+                            "comment": "FHIR maiden is a name used before marriage; a birth name overlaps with it but is not limited to that case."
                         }
                     ]
                 },
@@ -599,7 +591,7 @@
                         {
                             "code": "official",
                             "display": "Official",
-                            "equivalence": "equivalent"
+                            "equivalence": "wider"
                         }
                     ]
                 },
@@ -640,7 +632,7 @@
                         {
                             "code": "anonymous",
                             "display": "Anonymous",
-                            "equivalence": "equivalent"
+                            "equivalence": "wider"
                         }
                     ]
                 },
@@ -712,7 +704,8 @@
                         {
                             "code": "official",
                             "display": "Official",
-                            "equivalence": "equivalent"
+                            "equivalence": "inexact",
+                            "comment": "A tribal name is not always the name registered in an official government registry."
                         }
                     ]
                 },
@@ -884,7 +877,7 @@
                         {
                             "code": "home",
                             "display": "Home",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "FHIR doesn't distinguish types of homes for contacts"
                         }
                     ]
@@ -907,7 +900,7 @@
                         {
                             "code": "home",
                             "display": "Home",
-                            "equivalence": "equivalent",
+                            "equivalence": "wider",
                             "comment": "FHIR doesn't distinguish types of homes for contacts"
                         }
                     ]
