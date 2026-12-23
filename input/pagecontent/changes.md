@@ -1,13 +1,13 @@
 
 The Da Vinci Unsolicited Notifications Implementation Guide was supported by the [Da Vinci] initiative.
 
-### Version {{site.data.ig.version}}
+### Version {{site.data.fhir.ig.version}}
 
 - Publication Date: 2025-1-15
 - url: <https://hl7.org/fhir/us/davinci-alerts/STU1.1/>
 - Based on FHIR version : 4.0.1
 
-#### What's new in Version {{site.data.ig.version}} of Da Vinci Unsolicited Notifications:
+#### What's new in Version {{site.data.fhir.ig.version}} of Da Vinci Unsolicited Notifications:
 
 This STU Update of the Da Vinci Unsolicited Notifications Implementation Guide is the third published version of this guide. The sponsoring HL7 International/Infrastructure And Messaging Work Group members agreed to and voted on the resolution of the community review comments and edits to this guide. There are no updates from the 1.1.0-preview version. For a detailed list of the changes for previous versions, see the 1.1.0-preview version below.
 
@@ -56,10 +56,10 @@ The first official published version of the Da Vinci Unsolicited Notifications I
   1. Update Guidance on [Errors and ReliableDeliver](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#reliable-delivery) ([FHIR-26165](https://jira.hl7.org/browse/FHIR-26165), [FHIR-26201](https://jira.hl7.org/browse/FHIR-26201) [FHIR-26285](https://jira.hl7.org/browse/FHIR-26285),[FHIR-26190](https://jira.hl7.org/browse/FHIR-26190),[FHIR-26176](https://jira.hl7.org/browse/FHIR-26176)).
   1. Update [Scope and Usage](https://hl7.org/fhir/us/davinci-alerts/STU1/index.html#scope-and-usage)([FHIR-26200](https://jira.hl7.org/browse/FHIR-26200), [FHIR-26182](https://jira.hl7.org/browse/FHIR-26182) #[FHIR-26132](https://jira.hl7.org/browse/FHIR-26132),#[FHIR-26129](https://jira.hl7.org/browse/FHIR-26129),[FHIR-26184](https://jira.hl7.org/browse/FHIR-26184)).
   1. Update [Precondition and Assumption](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#preconditions-and-assumptions)([FHIR-26200](https://jira.hl7.org/browse/FHIR-26200),#[FHIR-26132](https://jira.hl7.org/browse/FHIR-26132) #[FHIR-26129](https://jira.hl7.org/browse/FHIR-26129),#[FHIR-26117](https://jira.hl7.org/browse/FHIR-26117),[FHIR-26121](https://jira.hl7.org/browse/FHIR-26121)).
-  1. Update introduction to the [The Da Vinci Notification Message Bundl](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#the-da-vinci-notification-message-bundle)([FHIR-26200](https://jira.hl7.org/browse/FHIR-26200)).
-  1. Update [Use Case Backgroun](https://hl7.org/fhir/us/davinci-alerts/STU1/usecases.html#use-case-background)([FHIR-26182](https://jira.hl7.org/browse/FHIR-26182),[FHIR-26116](https://jira.hl7.org/browse/FHIR-26116)).
+  1. Update introduction to the [The Da Vinci Notification Message Bundle](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#the-da-vinci-notification-message-bundle)([FHIR-26200](https://jira.hl7.org/browse/FHIR-26200)).
+  1. Update [Use Case Background](https://hl7.org/fhir/us/davinci-alerts/STU1/usecases.html#use-case-background)([FHIR-26182](https://jira.hl7.org/browse/FHIR-26182),[FHIR-26116](https://jira.hl7.org/browse/FHIR-26116)).
   1. Clarify how Intermediary [forwards message](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#forwarding-notifications-using-this-framework) within framework and add [Notification Forwarder CapabilityStatement] ([FHIR-26177](https://jira.hl7.org/browse/FHIR-26177))
-  1. Clarify [Intermediary rol](https://hl7.org/fhir/us/davinci-alerts/STU1/index.html#roles-and-actors) ([FHIR-26148](https://jira.hl7.org/browse/FHIR-26148))
+  1. Clarify [Intermediary role](https://hl7.org/fhir/us/davinci-alerts/STU1/index.html#roles-and-actors) ([FHIR-26148](https://jira.hl7.org/browse/FHIR-26148))
   1. Clarify how to [sort incoming message](https://hl7.org/fhir/us/davinci-alerts/STU1/guidance.html#sending-unsolicited-notifications) (#[FHIR-26132](https://jira.hl7.org/browse/FHIR-26132))
   1. Add [Transfer notification use cas](https://hl7.org/fhir/us/davinci-alerts/STU1/usecases.html). (#[FHIR-26909](https://jira.hl7.org/browse/FHIR-26909))
   1. Flatten and Remove child concept for admit and discharge from the [Da Vinci Notification Event CodeSystem]. ([FHIR-26268](https://jira.hl7.org/browse/FHIR-26268),[FHIR-26178](https://jira.hl7.org/browse/FHIR-26178),[FHIR-26179](https://jira.hl7.org/browse/FHIR-26179),[FHIR-26180](https://jira.hl7.org/browse/FHIR-26180), [FHIR-26136](https://jira.hl7.org/browse/FHIR-26136))
