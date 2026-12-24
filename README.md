@@ -31,7 +31,7 @@ Build output is not committed: `output/`, `temp/`, `template/`, `input-cache/`, 
 As of December 2026 the QA report shows 6 errors and 1 warning, local and CI alike:
 
 - 4 errors on `ImplementationGuide.dependsOn` for the US Core 6.1.0 and 3.1.1 dependencies. The configuration matches the Da Vinci CDex guide. Changing the dependency `uri` to the `v610`/`v311` canonical clears these errors but makes the IG Publisher check, and fail to resolve, every link into US Core 3.1.1.
-- 2 errors: the ADT Notification Condition profile binds `Condition.code` as preferred, while US Core 3.1.1 and 6.1.0 require extensible.
+- 2 errors: the ADT Notification Condition profile inherits a preferred binding on `Condition.code` from its US Core 7.0.0 base, but claims compliance (`compliesWithProfile`) with the US Core 3.1.1 and 6.1.0 profiles, which require extensible. See [FHIR-60537](https://jira.hl7.org/browse/FHIR-60537).
 - 1 warning: the IG Publisher proposes a revised Jira specification file (see below).
 
 ### Suppressed messages
