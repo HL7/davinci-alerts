@@ -7,7 +7,7 @@ Source for the HL7 FHIR R4 Da Vinci Unsolicited Notifications Implementation Gui
 
 ## Status
 
-The current version is 1.1.0 (STU 1.1). The STU period ends in March 2027, and the Da Vinci Project Management Office (PMO) has paused work on this guide for 2027. The options under discussion (let the STU expire, request an extension, reballot, or withdraw) are in the Zulip topic [Community Input on Future of Notifications IG](https://chat.fhir.org/#narrow/channel/205917-Da-Vinci-Alerts/topic/Community.20Input.20on.20Future.20of.20Notifications.20IG).
+The current version is 1.1.0 (STU 1.1). The STU period ends in March 2027, and the Da Vinci Project Management Office (PMO) has paused work on this guide for 2027. The options under discussion (let the STU expire, request an extension, reballot, or withdraw) are in the Zulip topic [Community Input on Future of Notifications IG](https://chat.fhir.org/#narrow/channel/205917-Da-Vinci-Alerts/topic/Community.20Input.20on.20Future.20of.20Notifications.20IG). The rationale for a two-year extension is on the Confluence page [2027 STU Extension Rationale](https://confluence.hl7.org/spaces/DVP/pages/515413820/2027+STU+Extension+Rationale).
 
 ## Building
 
